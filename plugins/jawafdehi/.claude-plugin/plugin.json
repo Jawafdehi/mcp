@@ -19,7 +19,6 @@
     "documents",
     "mcp"
   ],
-  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://jawafdehi.org.np/privacy/",
   "termsOfServiceUrl": "https://jawafdehi.org.np/terms/",
   "documentationUrl": "https://jawafdehi.org.np/mcp/",
