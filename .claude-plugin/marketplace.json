@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "The Jawafdehi plugin: the MCP server at https://api.jawafdehi.org/mcp plus its research and document-reading skills.",
-    "version": "0.3.0"
+    "version": "0.3.1"
   },
   "plugins": [
     {
