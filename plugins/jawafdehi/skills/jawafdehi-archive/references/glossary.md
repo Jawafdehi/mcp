@@ -64,7 +64,7 @@ the Devanagari where it is the real term, and gloss it on first use for an Engli
 
 | Term | Meaning |
 |---|---|
-| Jawafdehi case | A curated, human-reviewed accountability record built from official sources, published on jawafdehi.org. |
+| Jawafdehi case | A curated, human-reviewed accountability record built from official sources, published on the Jawafdehi website. |
 | Court case | A raw record from Nepal's court system, mirrored into the archive. Most of the court docket is ordinary litigation, not corruption. |
 | Entity | A person, organisation, government body, court or place, with a stable identifier so it can be followed across cases. |
 | Material | A source document behind a case — court order, charge sheet, official report, news article, press release, precedent or procurement notice. |

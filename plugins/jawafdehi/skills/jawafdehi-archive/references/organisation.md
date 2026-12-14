@@ -63,8 +63,8 @@ Money goes primarily to **Nepali students interning at Jawafdehi** — the peopl
 research, verify and maintain the archive — along with the hosting and tooling that keep
 the platform running and free.
 
-Jawafdehi's finances and operations are transparent. Anyone who wants detail can write to
-**inquiry@jawafdehi.org** and ask.
+Jawafdehi's finances and operations are transparent. Anyone who wants detail can ask
+through the contact page on the Jawafdehi website.
 
 Gifts to the US entity, Jawafdehi Initiative Inc., are tax-deductible for US taxpayers to
 the extent allowed by law (EIN 42-3114954). Jawafdehi makes no claim that gifts are
@@ -171,9 +171,9 @@ subjects of accountability reporting.
 
 **Case data** is published under **Creative Commons Attribution-NonCommercial 4.0 (CC
 BY-NC 4.0)**. Anyone may read, share and build on it for non-commercial purposes —
-journalism, research, education, advocacy — with credit to Jawafdehi.org. Commercial use
-requires a separate licence, which carries ethical-use terms; write to
-inquiry@jawafdehi.org. The data is deliberately **not** placed in the public domain, so
+journalism, research, education, advocacy — with credit to Jawafdehi. Commercial use
+requires a separate licence, which carries ethical-use terms; ask through the contact
+page on the Jawafdehi website. The data is deliberately **not** placed in the public domain, so
 the archive remains a single authoritative and correctable source.
 
 **Software** is published under the **Hippocratic License 3.0**, an ethical-source licence
@@ -183,12 +183,13 @@ likhit, the Nepali document-to-Markdown converter. Some internal tooling remains
 
 ## How to report a corruption case
 
-Use the **"Report a case" form** on jawafdehi.org, with as much detail and supporting
+Use the **"Report a case" form** on the Jawafdehi website, with as much detail and supporting
 documentation as possible. Reports may be submitted **anonymously or with identity
 attached**. Every submission is reviewed before anything is published, and Jawafdehi may
 follow up for verification if contact details were left.
 
-Other channels: **report@jawafdehi.org**, or **WhatsApp +977 9768630501**.
+Other channels: the report email or the WhatsApp number listed on the Jawafdehi website's
+contact page.
 
 After submission, the report enters the verification queue. The team reviews it,
 corroborates it across sources, and decides whether it meets publication standards. **This
@@ -196,9 +197,9 @@ typically takes 7–14 days**, depending on complexity. Anyone who left contact 
 notified of the outcome.
 
 To go straight to the authorities instead, corruption can be reported to the **CIAA** —
-hotline **107**, toll-free **1660-01-22233**, or **ujuri@ciaa.gov.np** — or to
-**Transparency International Nepal** at
-transparency.org/en/report-corruption/nepal.
+hotline **107**, toll-free **1660-01-22233**, or the complaint channels on the CIAA's own
+website — or to **Transparency International Nepal** through its website's
+report-corruption page for Nepal.
 
 ## How to support Jawafdehi
 
@@ -206,8 +207,8 @@ transparency.org/en/report-corruption/nepal.
 US entity, and domestically in Nepal through the Nepal entity. Contributions primarily
 fund employment — the researchers and verifiers who build the archive — plus hosting and
 tooling. Gifts to Jawafdehi Initiative Inc. (501(c)(3), EIN 42-3114954) are tax-deductible
-for US taxpayers to the extent allowed by law. For donation questions, write to
-inquiry@jawafdehi.org.
+for US taxpayers to the extent allowed by law. For donation questions, use the contact page
+on the Jawafdehi website.
 
 **By volunteering.** No expertise is required — what is needed is care for Nepal and a
 willingness to contribute a skill. Volunteers work on data scraping, outreach, platform
@@ -218,16 +219,14 @@ the community WhatsApp group.
 
 ## Contact
 
-- **Report a case:** report@jawafdehi.org · WhatsApp +977 9768630501 · the "Report a case"
-  form on jawafdehi.org
-- **Donations and general inquiry:** inquiry@jawafdehi.org
-- **Privacy questions:** privacy@jawafdehi.org
+All of these are on the Jawafdehi website's contact and feedback pages. Point the reader
+there rather than quoting addresses:
+
+- **Report a case:** the "Report a case" form, the report email, or WhatsApp
+- **Donations and general inquiry:** the general inquiry contact
+- **Privacy questions:** the privacy contact
 - **Official and legal correspondence (US):** Jawafdehi Initiative Inc., c/o INC Authority
   RA (registered agent), 755 W Big Beaver Rd, Ste 2020-R, Troy, MI 48084, USA
-- **Facebook:** https://www.facebook.com/jawafdehi
-- **Instagram:** https://www.instagram.com/jawafdehi
-- **WhatsApp community group:** https://chat.whatsapp.com/G0ClvdgqkXoENIqHVTIV31
-- **WhatsApp direct:** +977 9768630501
-- **Other social:** YouTube · LinkedIn · Linktree (https://linktr.ee/jawafdehi)
-- **Website:** jawafdehi.org · research at jawafdehi.org/research · public assistant at
-  chat.jawafdehi.org
+- **Social and community:** Facebook, Instagram, a WhatsApp community group, YouTube and
+  LinkedIn, all under the name Jawafdehi
+- **Website:** the Jawafdehi website, with a research section and a public assistant

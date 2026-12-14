@@ -1,6 +1,6 @@
 ---
 name: jawafdehi-archive
-description: Researches and answers questions about Nepali corruption and accountability using the Jawafdehi archive — published Jawafdehi cases, politicians and government bodies, CIAA and Auditor General material, and Nepal's court record — through the Jawafdehi MCP server at api.jawafdehi.org/mcp. Use when asked about a Nepali public figure or office, a corruption allegation in Nepal, a Nepali court case or a Bikram Sambat date; when deciding which Jawafdehi tool answers a question; or when asked what Jawafdehi is, who runs it, how it is funded, how to report a case or how its data may be reused.
+description: Researches and answers questions about Nepali corruption and accountability using the Jawafdehi archive — published Jawafdehi cases, politicians and government bodies, CIAA and Auditor General material, and Nepal's court record — through the Jawafdehi MCP server. Use when asked about a Nepali public figure or office, a corruption allegation in Nepal, a Nepali court case or a Bikram Sambat date; when deciding which Jawafdehi tool answers a question; or when asked what Jawafdehi is, who runs it, how it is funded, how to report a case or how its data may be reused.
 ---
 
 # Researching the Jawafdehi archive
@@ -11,8 +11,7 @@ Jawafdehi documents corruption and accountability in Nepal: it takes the officia
 claim links back to its source. This skill covers how to search that archive, how to
 answer from it, and what the organisation behind it is.
 
-The server is `https://api.jawafdehi.org/mcp`. Tools below are named without their
-client prefix; in Claude they appear as `jawafdehi:search_archive` and so on.
+Tools below are named without their client prefix; in Claude they appear as `jawafdehi:search_archive` and so on.
 
 ## Contents
 
@@ -81,8 +80,8 @@ only the `get_*` and `browse_* action=get` calls return a full record.
 - [ ] 1. Decide the corpus. Unsure → search_archive with type=[...]
 - [ ] 2. Search it, in both scripts if the subject is a Nepali name
 - [ ] 3. Take the slug / IRI from the result
-- [ ] 4. Fetch the one record you need
-- [ ] 5. Cite the source URL for every factual claim
+- [ ] 4. Get the one record you need
+- [ ] 5. Cite the source link for every factual claim
 ```
 
 `search_archive` is the one that spans everything: `type` accepts any of
@@ -104,18 +103,18 @@ entity: 1}`. There is a published case, so the case corpus is the right place.
   {"slug": "giribandhu-tea-estate-land-swap",
    "title": "Giribandhu Tea Estate Land Swap Scandal",
    "case_type": "CORRUPTION", "date": "2019-02-18",
-   "url": "/case/giribandhu-tea-estate-land-swap"}]}
+   "url": "<case-url>"}]}
 ```
 
 **Step 3** — `get_jawafdehi_case(slug="giribandhu-tea-estate-land-swap")` for the
 allegations, the entities involved and the evidence cited.
 
-**Step 4** — cite `https://jawafdehi.org/case/giribandhu-tea-estate-land-swap`, plus
+**Step 4** — cite the case page link that the tool returns (its `url` field), plus
 the underlying document for any specific figure.
 
 Note what step 2 did **not** need: a case ID. `get_jawafdehi_case` takes the `slug`.
-Entity tools take the full canonical IRI instead —
-`https://jawafdehi.org/entity/person/ram-chandra-poudel` — passed as `entity_ids` to
+Entity tools take the full canonical IRI instead (the `iri` field a search result
+returns, e.g. `<entity-iri>`), passed as `entity_ids` to
 `get_entities`, which accepts up to 100 of them in one call, so batch rather than looping.
 
 ## Searching in two scripts
@@ -194,7 +193,7 @@ that it did not happen. Say which corpus you searched and in which scripts.
 
 **Documents are large.** The archive holds hundreds of thousands of documents, some of
 them several hundred pages of Devanagari — one Auditor General report is roughly
-600k–900k tokens. Never fetch a whole document to answer one question; use the
+600k–900k tokens. Never read a whole document to answer one question; use the
 `jawafdehi-document-reader` skill, which navigates to one page range, table or figure.
 
 **Figures deserve the source.** When a number matters, trace it to the document it came
@@ -246,8 +245,8 @@ Every factual claim gets a source. Prefer, in order:
 
 1. The underlying document (`source_links` on a material, the court order, the CIAA
    press release).
-2. The Jawafdehi case page — `https://jawafdehi.org/case/<slug>`.
-3. The entity record — `https://jawafdehi.org/entity/<prefix>/<slug>`.
+2. The Jawafdehi case page: cite the link the tool returns (its `url` field).
+3. The entity record: cite its `iri` field as the tool returns it.
 
 Name the person or body as the archive spells it, and keep the Nepali spelling
 alongside the English one where the answer will be read in Nepali.
