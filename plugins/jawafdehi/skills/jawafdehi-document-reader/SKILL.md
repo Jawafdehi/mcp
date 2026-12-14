@@ -67,16 +67,16 @@ report hunting for a term; that is what step 4's search is for.
 2081/82 report's IRI. **Every later call needs it:**
 
 ```
-iri = https://jawafdehi.org/material/ciaa_annual_report/ee0b4f80b24b8665
+iri = <document-iri>
 ```
 
 **Step 3** — `jawafdehi:get_document_overview(iri=iri)`:
 
 ```json
-{"iri": "https://jawafdehi.org/material/ciaa_annual_report/ee0b4f80b24b8665",
+{"iri": "<document-iri>",
  "readable": true,
- "source_links": [{"role": "RAW", "url": "https://ngm-store.jawafdehi.org/…pdf"},
-                  {"role": "SOURCE_PAGE", "url": "https://ciaa.gov.np/singlePublications/219"}],
+ "source_links": [{"role": "RAW", "url": "<pdf-link>"},
+                  {"role": "SOURCE_PAGE", "url": "<publisher-page-link>"}],
  "content": {"pages": 446, "pages_read": 433, "tables": 145, "figures": 46,
              "provenance": {"doc_id": "ciaa-2081-82", "transcript_verdict": "clean"}}}
 ```
@@ -150,7 +150,7 @@ OCR artefacts that nothing in the response flags, on pages marked `anchored` wit
 one cell (`10,245 27.67`). The quality fields describe whether we *read* the page, not
 whether the digits are right.
 
-**`truncated: true` means your answer is incomplete.** Narrow the range or fetch one item
+**`truncated: true` means your answer is incomplete.** Narrow the range or read one item
 at a time. Never summarise a clipped payload as though it were whole.
 
 On a search result it means something sharper, and getting it wrong will make you miss the
@@ -168,7 +168,7 @@ of it and says nothing about whether your term appears. Quote only what the snip
 actually shows, and never report a phonetic or folio hit as the document using that term.
 
 **A snippet is a window, not a sentence.** It is ~190 characters around the match, and an
-ellipsis marks each end that was cut. Fetch the page or key with
+ellipsis marks each end that was cut. Read the page or key with
 `jawafdehi:read_document_part` before quoting anything from it.
 
 **On a chart, `estimated: true` means the value was read off the image**, not from a
